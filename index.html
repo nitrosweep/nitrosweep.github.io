@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NitroSweep PC Optimizer · Limpiador y optimizador de PC gratis para Windows</title>
-<meta name="description" content="NitroSweep PC Optimizer es un optimizador y limpiador de PC gratis para Windows 10 y 11. Acelera la PC, libera espacio, tiene modo juego para más FPS y te dice por qué anda lenta. Sin publicidad y de código abierto.">
-<meta name="keywords" content="optimizador de PC gratis, limpiador de PC, acelerar PC, Windows 11, Windows 10, modo juego, más FPS, liberar espacio, PC lenta, NitroSweep">
+<meta name="description" content="NitroSweep PC Optimizer es un optimizador y limpiador de PC gratis para Windows 10 y 11. Acelera la PC, libera espacio, tiene modo juego para más FPS y te dice por qué anda lenta. Con copia de partidas, prueba de velocidad y tareas programadas. Sin publicidad y de código abierto.">
+<meta name="keywords" content="optimizador de PC gratis, limpiador de PC, acelerar PC, Windows 11, Windows 10, modo juego, más FPS, liberar espacio, PC lenta, copia de partidas guardadas, prueba de velocidad de PC, borrado seguro, programar apagado, NitroSweep">
 <!-- Google Search Console: no sacar, o se pierde la verificación. -->
 <meta name="google-site-verification" content="W2uHCtIX35nZYq3o7lizjqFg27fCw6AXsRChKIdoaEE">
 <link rel="canonical" href="https://nitrosweep.github.io/">
@@ -33,7 +33,8 @@
   "url": "https://nitrosweep.github.io/",
   "downloadUrl": "https://github.com/marcoscd2203/clean-ia-app/releases/latest",
   "image": "https://nitrosweep.github.io/imagenes/icono-256.png",
-  "inLanguage": "es"
+  "inLanguage": ["es", "en"],
+  "featureList": ["Limpieza segura con cuarentena", "Optimización de Windows", "Modo juego y métricas en pantalla", "Diagnóstico de la PC", "Copia de partidas guardadas", "Historial por juego", "Prueba de velocidad", "Modo trabajo", "Permisos de cámara, micrófono y ubicación", "Borrado seguro", "Ordenar Descargas y Escritorio", "Tareas programadas", "Informe mensual"]
 }
 </script>
 <style>
@@ -87,6 +88,14 @@ section > .wrap > p.sub { text-align: center; color: var(--muted); max-width: 72
 details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 0 auto 12px; max-width: 820px; }
 summary { cursor: pointer; font-weight: 600; }
 details p { color: var(--muted); margin: 10px 0 0; }
+.groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+.groups h3 { margin: 0 0 12px; font-size: 19px; color: var(--accent); }
+.groups ul { list-style: none; margin: 0; padding: 0; }
+.groups li { padding: 9px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 15.5px; line-height: 1.5; }
+.groups li b { display: block; color: var(--ink); font-weight: 600; }
+.new { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: rgba(46, 230, 200, .16); color: var(--accent); font-size: 12px; font-weight: 700; vertical-align: 1px; }
+.alt { background: rgba(255, 255, 255, .015); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+section[id], .feature[id] { scroll-margin-top: 64px; }
 .cta { text-align: center; background: linear-gradient(180deg, transparent, rgba(46, 230, 200, .07)); }
 footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 14px; text-align: center; }
 @media (max-width: 820px) { .feature, .feature.flip { grid-template-columns: 1fr; } .feature.flip .text { order: 0; } header nav { display: none; } }
@@ -98,7 +107,7 @@ footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted)
   <div class="wrap">
     <img src="imagenes/icono-64.png" alt="">
     <b>NitroSweep PC Optimizer</b>
-    <nav><a href="#funciones">Funciones</a><a href="#juegos">Juegos</a><a href="#seguridad">Seguridad</a><a href="#preguntas">Preguntas</a></nav>
+    <nav><a href="#funciones">Funciones</a><a href="#juegos">Juegos</a><a href="#herramientas">Herramientas</a><a href="#todas">Todo lo que hace</a><a href="#seguridad">Seguridad</a><a href="#preguntas">Preguntas</a></nav>
   </div>
 </header>
 
@@ -119,7 +128,7 @@ footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted)
     </div>
     <p class="small"><span class="version">Última versión</span> · Windows 10 y 11 (64 bits) · Sin publicidad · Código abierto</p>
     <div class="shot"><img src="imagenes/inicio.png" width="1457" height="903" alt="NitroSweep PC Optimizer: la página Optimizar con el puntaje de la PC y los ajustes recomendados"></div>
-    <div class="badges"><span>Gratis</span><span>No hace falta ser administrador</span><span>Todo se puede deshacer</span><span>Se actualiza solo</span><span>En español</span></div>
+    <div class="badges"><span>Gratis</span><span>No hace falta ser administrador</span><span>Todo se puede deshacer</span><span>Se actualiza solo</span><span>En español e inglés</span></div>
   </div>
 </div>
 
@@ -174,12 +183,49 @@ footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted)
   </div>
 </section>
 
-<section id="seguridad">
+<section id="herramientas" class="alt">
+  <div class="wrap">
+    <h2>Herramientas <span class="new">Nuevo</span></h2>
+    <p class="sub">Doce funciones nuevas para usar cuando las necesites, todas en una página.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">📈</div><h3>Historial por juego</h3><p>Horas, FPS y temperatura de cada juego. Te avisa si uno empieza a andar peor que antes.</p></div>
+      <div class="card"><div class="ico">💾</div><h3>Copia de partidas</h3><p>Encuentra tus partidas guardadas, las copia solas a otro disco y te deja volver a una anterior.</p></div>
+      <div class="card"><div class="ico">🚚</div><h3>Mover juegos entre discos</h3><p>Te muestra cuáles están en un disco lento y los pasa al SSD. La tienda los sigue encontrando.</p></div>
+      <div class="card"><div class="ico">⏱️</div><h3>Prueba de velocidad</h3><p>Procesador, memoria y disco en menos de un minuto, comparados con antes de optimizar.</p></div>
+      <div class="card"><div class="ico">🎧</div><h3>Modo trabajo</h3><p>Para editar, estudiar o generar imágenes: lo tuyo va primero, lo demás espera y los avisos se callan.</p></div>
+      <div class="card"><div class="ico">🐢</div><h3>Límite por programa</h3><p>El que consume mucho queda siempre con prioridad baja y no frena a los demás.</p></div>
+      <div class="card"><div class="ico">📷</div><h3>Cámara, micrófono y ubicación</h3><p>Qué programas los usaron y cuándo, con un botón para quitarles el acceso.</p></div>
+      <div class="card"><div class="ico">🔧</div><h3>Controladores con problemas</h3><p>Qué piezas fallan o tienen un controlador viejo, con el enlace a la página oficial.</p></div>
+      <div class="card"><div class="ico">🔒</div><h3>Borrado seguro</h3><p>Escribe encima de los archivos antes de borrarlos. En un SSD no se puede asegurar, y la app te lo dice.</p></div>
+      <div class="card"><div class="ico">🗂️</div><h3>Ordenar Descargas y Escritorio</h3><p>Por tipo o por mes. Ves todo antes de mover nada y se deshace con un clic.</p></div>
+      <div class="card"><div class="ico">⏰</div><h3>Programar tareas</h3><p>Limpiar, revisar, copiar tus partidas, suspender o apagar la PC a la hora que elijas.</p></div>
+      <div class="card"><div class="ico">📄</div><h3>Informe mensual</h3><p>Espacio liberado, arranque, temperaturas y salud de los discos en una página para guardar o imprimir.</p></div>
+    </div>
+    <div class="shot"><img src="imagenes/herramientas.png" loading="lazy" alt="Página Herramientas de NitroSweep con la lista de funciones y el estado de cada una"></div>
+  </div>
+</section>
+
+<section id="todas">
+  <div class="wrap">
+    <h2>Todo lo que hace</h2>
+    <p class="sub">Y además de las herramientas, esto también viene incluido y gratis.</p>
+    <div class="groups">
+      <div class="card"><h3>Liberar espacio</h3><ul><li><b>Limpieza automática</b>Cachés de navegadores, Windows, placa de video y programas, sola y con la PC sin usar.</li><li><b>Mapa del disco y archivos grandes</b>Qué ocupa lugar en cada unidad y qué creció en las últimas semanas.</li><li><b>Fotos, videos y archivos repetidos</b>También las fotos parecidas, para quedarte con la mejor.</li><li><b>Espacio que guarda Windows</b>Versiones anteriores, hibernación y puntos de restauración.</li><li><b>Llevar carpetas a otro disco</b>Los programas las siguen encontrando y se pueden traer de vuelta.</li><li><b>Carpetas de IA local</b>Modelos repetidos o sin usar de ComfyUI, Ollama y Python.</li></ul></div>
+      <div class="card"><h3>Que ande más rápido</h3><ul><li><b>Unos 50 ajustes de Windows</b>Cada uno dice qué hace y qué se pierde. Se deshacen.</li><li><b>Quitar procesos</b>Apaga lo que trabaja solo y vigila que no vuelva.</li><li><b>Dormir lo que no usás</b>Pasa a eficiencia lo que está sin ventana, sin cerrarlo.</li><li><b>Arranque</b>Qué se abre con Windows, cuánto lo demora y cómo apagarlo.</li><li><b>Apps que vienen con Windows</b>Quitás las que no usás y las recuperás cuando quieras.</li><li><b>Optimizar discos</b>TRIM en los SSD y desfragmentar en los rígidos, con la herramienta de Windows.</li></ul></div>
+      <div class="card"><h3>Juegos</h3><ul><li><b>Modo juego automático</b>Reconoce el juego, frena lo de fondo y al salir deja todo como estaba.</li><li><b>Métricas en pantalla</b>FPS, temperatura y uso de la PC sobre el juego.</li><li><b>¿Mi PC corre este juego?</b>Compara tu PC con los requisitos de Steam.</li><li><b>Ping por región</b>Qué servidores te quedan más cerca.</li><li><b>Perfil por juego</b>Qué cerrar, qué dejar y qué placa de video usar.</li><li><b>FPS antes y después</b>Una medición en la misma partida, para saber si sirve.</li></ul></div>
+      <div class="card"><h3>Diagnóstico y cuidado</h3><ul><li><b>¿Por qué anda lenta?</b>Qué programa llevó la PC al límite, y cuándo.</li><li><b>Salud y temperatura</b>Discos, placa de video, procesador y batería.</li><li><b>Internet</b>Respuesta, cortes, DNS y quién usa la conexión.</li><li><b>Cuelgues y pantallas azules</b>Explicados en palabras simples.</li><li><b>Copia de tus carpetas</b>A otro disco, con aviso si hace mucho que no la hacés.</li><li><b>¿Qué me conviene mejorar?</b>Qué pieza vale la pena cambiar, y cuándo no hace falta gastar.</li></ul></div>
+      <div class="card"><h3>Aplicaciones</h3><ul><li><b>Las que no usás</b>Cuánto ocupan y hace cuánto no las abrís.</li><li><b>Desinstalar sin restos</b>Busca carpetas, registro, tareas y servicios que quedaron.</li><li><b>Actualizar programas</b>Todos juntos, con la herramienta de Microsoft.</li><li><b>Qué deja cada instalación</b>Anota dónde escribe cada programa nuevo.</li><li><b>Extensiones del navegador</b>Cuáles pueden ver todo lo que hacés en internet.</li></ul></div>
+      <div class="card"><h3>Todos los días</h3><ul><li><b>Puntaje de tu PC</b>De 0 a 100, con qué lo baja y cómo resolverlo.</li><li><b>Buscador</b>Ctrl+K, escribís lo que querés hacer y vas directo.</li><li><b>Piloto automático</b>En la bandeja, limpia y cuida la PC sin molestarte cuando jugás.</li><li><b>Asistente con Gemini</b>Opcional: arma un plan y vos lo confirmás.</li><li><b>Volver todo como estaba</b>Deshace de una vez los cambios hechos en Windows.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="seguridad" class="alt">
   <div class="wrap">
     <h2>Hecha para no romper nada</h2>
     <p class="sub">Un optimizador que asusta no sirve. NitroSweep sigue reglas claras.</p>
     <div class="grid">
-      <div class="card"><h3>Todo se deshace</h3><p>Cada ajuste se puede volver atrás, y «Volver todo como estaba» deshace de una vez lo que cambió la app.</p></div>
+      <div class="card"><h3>Todo se deshace</h3><p>Cada ajuste se puede volver atrás, y «Volver todo como estaba» deshace de una vez lo que cambió la app en Windows. El borrado seguro es para siempre, y te lo avisa antes.</p></div>
       <div class="card"><h3>Sin trucos falsos</h3><p>No trae «liberar RAM» ni limpiar el registro: no sirven. Solo lo que tiene efecto real.</p></div>
       <div class="card"><h3>Tu seguridad, intacta</h3><p>El análisis nunca propone apagar Defender ni las actualizaciones de seguridad.</p></div>
       <div class="card"><h3>Tus datos, en tu PC</h3><p>El análisis se hace en tu computadora. El asistente con IA es opcional y te pide permiso antes de usarse.</p></div>
